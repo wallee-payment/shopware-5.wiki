@@ -6,6 +6,8 @@
 
 ## Installation
 
+![Plugin Manager](images/plugin-manager.png)
+
 1. Upload the plugin files to the store's root directory using FTP/SSH.
 2. Login to the backend of your Shopware store.
 3. Start the store's Plugin Manager (**Configuration -> Plugin Manager**) and open the part **Installed**.
@@ -13,6 +15,8 @@
 5. Activate the plugin.
 
 ## Configuration
+
+![Plugin Configuration](images/plugin-configuration.png)
 
 1. The plugin's configuration can be found in the Plugin Manager or in the **Payment methods** folder in **Configuration -> Basic settings**.
 2. Enter the Wallee application user's access information and the space id.
