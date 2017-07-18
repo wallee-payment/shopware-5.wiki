@@ -22,6 +22,7 @@
 2. Enter the Wallee application user's access information and the space id.
 3. Save the values by clicking the **Save** button.
 4. Click the **Synchronize** button to create the payment methods in the Shopware store and setup the necessary webhooks.
+5. Be aware that you **link the payment method to the shipping method** otherwise it can not be used in the checkout.  
 
 ### Payment Method Configuration
 
