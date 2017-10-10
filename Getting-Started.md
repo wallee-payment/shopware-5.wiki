@@ -1,6 +1,6 @@
 ## Prerequisites
 
-1. If you don't already have one, create a [wallee](https://wallee.com/) account and set up a space.
+1. If you don't already have one, create a [wallee](https://wallee.com/) accoun, set up a space and sign up for a Shopware account.
 2. Then you need to create an application user that is allowed to access the space you want to link to the Shopware store. Navigate to your wallee account > application user and create your application user. The user ID and the authentication key will be shown to you. Make sure to write this information down.
 3. Setup at least one each of processor, payment method and connector configuration. More information about the processor concept can be found in the [documentation](https://app-wallee.com/doc/payment/processor-concept).
 
