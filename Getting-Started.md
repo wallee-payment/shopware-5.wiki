@@ -16,7 +16,7 @@
 
 ![Plugin Configuration](images/plugin-configuration.png)
 
-1. The plugin's configuration can be found in the Showare Plugin Manager or in the **Payment methods** folder in **Configuration -> Basic settings**.
+1. The plugin's configuration can be found in the Shopware Plugin Manager or in the **Payment methods** folder in **Configuration -> Basic settings**.
 2. Enter the credentials from before which means the wallee application user's access information and the space id. The configuration will be done automatically.
 3. Save the values by clicking the **Save** button.
 4. Click the **Synchronize** button to create the payment methods in the Shopware store and setup the necessary webhooks.
